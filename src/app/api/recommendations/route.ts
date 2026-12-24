@@ -90,7 +90,7 @@ Example titles:
 - Future of Education  
 - Healthy Eating Habits`,
         prompt: `Generate 3 engaging blog article titles related to "${article.title}".`,
-        temperature: 0.7,
+        temperature: 1,
         onFinish: async (data) => {
           await usage.add(data.usage.promptTokens, data.usage.completionTokens);
 

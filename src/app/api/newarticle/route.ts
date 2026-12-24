@@ -22,7 +22,7 @@ export async function POST(request: Request) {
         prompt: `Generate a concise, engaging blog title based on the following idea: "${prompt}". 
 The title should be broad enough to allow flexibility in the article, and should not include wordplay, colons, or overly abstract terms. 
 Return only the title.`,
-temperature: 1.5,
+      temperature: 1,
       schema: z.object({ title: z.string().describe("Article title")})
     })
 

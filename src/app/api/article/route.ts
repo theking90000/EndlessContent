@@ -34,7 +34,7 @@ The article should be well-structured, engaging, and informative.
 Start with an introduction that hooks the reader, followed by 2-4 main sections with clear subheadings, and end with a thoughtful conclusion. 
 Use a friendly yet professional tone. Avoid unnecessary jargon and explain concepts clearly. 
 The content should be valuable and accessible to a general audience.`,
-        temperature: 0.7,
+        temperature: 1,
         onFinish: async (data) => {
           await usage.add(data.usage.promptTokens, data.usage.completionTokens);
 

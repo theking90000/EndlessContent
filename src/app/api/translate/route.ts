@@ -43,7 +43,7 @@ Preserve the tone, structure, and style of the original blog content. Do not inc
 
 Instruction: ${locale}
 Text: ${article.content}`,
-        temperature: 0.7,
+        temperature: 1,
         onFinish: async (data) => {
           await usage.add(data.usage.promptTokens, data.usage.completionTokens);
 
