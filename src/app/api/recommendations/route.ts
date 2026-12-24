@@ -6,8 +6,8 @@ import { z } from 'zod';
 import { ThrowIfLimitExceed, tokenUsage } from '../utils';
 
 
-const model = openai.responses("gpt-4o-mini")
-const usage = tokenUsage("gpt-4o-mini");
+const model = openai.responses("gpt-6-luna")
+const usage = tokenUsage("gpt-6-luna");
 
 const articlesSchema = z.object({
   articleTitles: z.array(z.string().describe("blog article titles"))

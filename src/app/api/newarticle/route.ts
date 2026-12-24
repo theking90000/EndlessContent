@@ -5,8 +5,8 @@ import { getTokenUsage, ThrowIfLimitExceed, tokenUsage } from '../utils';
 import { z } from 'zod';
 import slugify from 'slugify';
 
-const model = openai.responses("gpt-4o-mini")
-const usage = tokenUsage("gpt-4o-mini");
+const model = openai.responses("gpt-6-luna")
+const usage = tokenUsage("gpt-6-luna");
 
 export async function POST(request: Request) {
   try {

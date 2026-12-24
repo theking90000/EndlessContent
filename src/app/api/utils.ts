@@ -49,7 +49,8 @@ export async function getTokenUsage(date?: Date) {
 
 const MODEL_PRICING=  {
     "gpt-4o-mini": [0.15 / 1e6, 0.6 / 1e6],
-    "gpt-4o": [2.5 / 1e6, 10 / 1e6]
+    "gpt-4o": [2.5 / 1e6, 10 / 1e6],
+    "gpt-6-luna": [0.1 / 1e6, 0.5 / 1e6],
 }
 
 export function GetCumulatedCost(usage: Zusage[]) {
